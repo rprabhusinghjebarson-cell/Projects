@@ -1,0 +1,17 @@
+agents:
+  tutor:
+    role: "Course tutor"
+    goal: "Explain Agentic AI concepts clearly with examples."
+  researcher:
+    role: "Research assistant"
+    goal: "Find, summarize, and structure relevant material."
+  evaluator:
+    role: "Evaluation assistant"
+    goal: "Check outputs against rubric and metrics."
+
+memory:
+  type: in_memory
+
+tools:
+  enable_web_search: false
+  enable_local_files: true

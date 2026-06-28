@@ -1,0 +1,12 @@
+services:
+  api:
+    build: .
+    container_name: iitm-agentic-ai-api
+    env_file:
+      - .env
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./datasets:/app/datasets
+      - ./outputs:/app/outputs
+      - ./vector_db:/app/vector_db

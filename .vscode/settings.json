@@ -1,0 +1,20 @@
+{
+  "python.defaultInterpreterPath": "C:/Users/rpj69/anaconda3/envs/iitm-agentic-ai/python.exe",
+  "python.terminal.activateEnvironment": true,
+  "python.analysis.typeCheckingMode": "basic",
+  "editor.formatOnSave": true,
+  "editor.codeActionsOnSave": {
+    "source.organizeImports": "explicit"
+  },
+  "[python]": {
+    "editor.defaultFormatter": "ms-python.black-formatter"
+  },
+  "jupyter.askForKernelRestart": false,
+  "files.exclude": {
+    "**/__pycache__": true,
+    "**/.pytest_cache": true,
+    "**/.ruff_cache": true,
+    "outputs": true,
+    "vector_db": true
+  }
+}

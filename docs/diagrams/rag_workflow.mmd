@@ -1,0 +1,10 @@
+flowchart TD
+    A[Raw documents] --> B[Ingest documents]
+    B --> C[Split chunks]
+    C --> D[Create embeddings]
+    D --> E[Store in vector database]
+    F[User question] --> G[Retrieve top-k context]
+    E --> G
+    G --> H[Build prompt]
+    H --> I[LLM answer]
+    I --> J[Evaluate]

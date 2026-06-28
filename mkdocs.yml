@@ -1,0 +1,8 @@
+site_name: IITM Pravartak Agentic AI
+site_description: Notes and documentation for Agentic AI coursework and capstone development.
+theme:
+  name: material
+nav:
+  - Home: README.md
+  - Architecture: architecture/overview.md
+  - References: references/README.md

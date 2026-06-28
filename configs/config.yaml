@@ -1,0 +1,12 @@
+app:
+  name: IITM_Pravartak_Agentic_AI
+  environment: development
+
+paths:
+  datasets: datasets
+  outputs: outputs
+  vector_db: vector_db
+  prompts: prompts
+
+logging:
+  level: INFO

@@ -1,0 +1,70 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Run Current Python File",
+      "type": "shell",
+      "command": "python",
+      "args": ["${file}"],
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": []
+    },
+    {
+      "label": "Run Pytest",
+      "type": "shell",
+      "command": "pytest",
+      "args": ["-v"],
+      "group": "test",
+      "problemMatcher": []
+    },
+    {
+      "label": "Format Project (Black)",
+      "type": "shell",
+      "command": "black",
+      "args": ["."],
+      "problemMatcher": []
+    },
+    {
+      "label": "Lint Project (Ruff)",
+      "type": "shell",
+      "command": "ruff",
+      "args": ["check", "."],
+      "problemMatcher": []
+    },
+    {
+      "label": "Fix Lint Issues (Ruff)",
+      "type": "shell",
+      "command": "ruff",
+      "args": ["check", ".", "--fix"],
+      "problemMatcher": []
+    },
+    {
+      "label": "Launch Jupyter Lab",
+      "type": "shell",
+      "command": "jupyter",
+      "args": ["lab"],
+      "problemMatcher": []
+    },
+    {
+      "label": "Build Vector DB",
+      "type": "shell",
+      "command": "python",
+      "args": ["scripts/build_vector_db.py"],
+      "problemMatcher": []
+    },
+    {
+      "label": "Download Models",
+      "type": "shell",
+      "command": "python",
+      "args": ["scripts/download_models.py"],
+      "problemMatcher": []
+    },
+    {
+      "label": "Start FastAPI",
+      "type": "shell",
+      "command": "uvicorn",
+      "args": ["src.api.main:app", "--reload"],
+      "problemMatcher": []
+    }
+  ]
+}

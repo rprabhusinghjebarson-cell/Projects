@@ -1,0 +1,53 @@
+name: iitm-agentic-ai
+
+channels:
+  - conda-forge
+  - defaults
+
+dependencies:
+  - python=3.13
+  - pip
+  - numpy
+  - pandas
+  - scipy
+  - matplotlib
+  - seaborn
+  - scikit-learn
+  - plotly
+  - jupyterlab
+  - notebook
+  - ipykernel
+  - openpyxl
+  - requests
+  - httpx
+  - python-dotenv
+  - pyyaml
+  - pip:
+      - openai
+      - anthropic
+      - google-genai
+      - transformers
+      - datasets
+      - accelerate
+      - sentence-transformers
+      - huggingface-hub
+      - langchain
+      - langchain-community
+      - langchain-core
+      - langchain-openai
+      - langchain-google-genai
+      - langgraph
+      - chromadb
+      - faiss-cpu
+      - pypdf
+      - pymupdf
+      - tiktoken
+      - crewai
+      - smolagents
+      - fastapi
+      - uvicorn
+      - rich
+      - tqdm
+      - black
+      - ruff
+      - pytest

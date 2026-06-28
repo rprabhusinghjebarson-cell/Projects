@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Environments
+.env
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local data and generated artifacts
+datasets/raw/*
+!datasets/raw/.gitkeep
+datasets/processed/*
+!datasets/processed/.gitkeep
+datasets/external/*
+!datasets/external/.gitkeep
+
+outputs/reports/*
+!outputs/reports/.gitkeep
+outputs/logs/*
+!outputs/logs/.gitkeep
+outputs/images/*
+!outputs/images/.gitkeep
+outputs/exports/*
+!outputs/exports/.gitkeep
+
+vector_db/chroma/*
+!vector_db/chroma/.gitkeep
+vector_db/faiss/*
+!vector_db/faiss/.gitkeep
+vector_db/embeddings/*
+!vector_db/embeddings/.gitkeep
+
+models/*
+logs/*
+
+# Keep directory placeholders
+!**/.gitkeep
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.idea/
+
+# Local setup archive created while cleaning the initial folder
+docs/setup/legacy_tests_config/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Docker/local runtime
+.dockerignore.local
