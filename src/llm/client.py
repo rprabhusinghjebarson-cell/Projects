@@ -21,7 +21,7 @@ class WellnessLLM:
     """Generate final wellness explanations using OpenAI or Gemini."""
 
     def __init__(self, provider: str | None = None) -> None:
-        load_dotenv()
+        load_dotenv(override=True)
         self.provider = (provider or os.getenv("LLM_PROVIDER", "auto")).strip().lower()
 
     def generate(self, prompt: str, fallback_text: str) -> LLMGeneration:

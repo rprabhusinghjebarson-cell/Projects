@@ -15,7 +15,7 @@ if str(PROJECT_ROOT) not in sys.path:
 
 from src.wellness_pipeline import WellnessRecoveryPipeline  # noqa: E402
 
-load_dotenv(PROJECT_ROOT / ".env")
+load_dotenv(PROJECT_ROOT / ".env", override=True)
 
 EXAMPLE_QUERIES = [
     "Should I do HIIT today?",
