@@ -3,9 +3,9 @@ requires = ["setuptools>=69", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "iitm-agentic-ai"
+name = "ai-wellness-recovery-agent"
 version = "0.1.0"
-description = "Starter project for IITM Pravartak Agentic AI Workflow Design and Systems Development"
+description = "IITM Pravartak capstone MVP for wearable recovery analysis, FAISS RAG, and safe workout readiness guidance."
 readme = "README.md"
 requires-python = ">=3.13"
 authors = [{ name = "Prabhu Singh Jebarson R" }]
@@ -22,7 +22,7 @@ target-version = ["py313"]
 [tool.ruff]
 line-length = 100
 target-version = "py313"
-src = ["src", "tests", "scripts"]
+src = ["src", "tests", "app"]
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "B", "UP"]

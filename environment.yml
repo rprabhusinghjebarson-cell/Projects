@@ -9,45 +9,22 @@ dependencies:
   - pip
   - numpy
   - pandas
-  - scipy
-  - matplotlib
-  - seaborn
   - scikit-learn
-  - plotly
   - jupyterlab
   - notebook
   - ipykernel
-  - openpyxl
   - requests
-  - httpx
   - python-dotenv
-  - pyyaml
   - pip:
-      - openai
-      - anthropic
-      - google-genai
-      - transformers
-      - datasets
-      - accelerate
-      - sentence-transformers
-      - huggingface-hub
+      - streamlit
+      - pypdf
+      - faiss-cpu
       - langchain
       - langchain-community
       - langchain-core
-      - langchain-openai
-      - langchain-google-genai
-      - langgraph
-      - chromadb
-      - faiss-cpu
-      - pypdf
-      - pymupdf
-      - tiktoken
-      - crewai
-      - smolagents
-      - fastapi
-      - uvicorn
-      - rich
-      - tqdm
-      - black
-      - ruff
+      - langchain-text-splitters
+      - openai
+      - google-genai
       - pytest
+      - ruff
+      - black

@@ -11,11 +11,11 @@
       "envFile": "${workspaceFolder}/.env"
     },
     {
-      "name": "FastAPI: src.api.main",
+      "name": "Streamlit MVP",
       "type": "debugpy",
       "request": "launch",
-      "module": "uvicorn",
-      "args": ["src.api.main:app", "--reload"],
+      "module": "streamlit",
+      "args": ["run", "app/streamlit_app.py"],
       "console": "integratedTerminal",
       "envFile": "${workspaceFolder}/.env"
     }

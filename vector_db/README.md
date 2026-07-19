@@ -1,9 +1,9 @@
-# Vector Databases
+# Vector DB
 
-Local vector database files live here.
+The Streamlit app builds a local FAISS index here:
 
-- `chroma/`
-- `faiss/`
-- `embeddings/`
+```text
+vector_db/faiss_wellness/
+```
 
-Generated indexes are ignored by Git.
+That generated index is ignored by Git and can be rebuilt any time from the PDFs in `data/`.

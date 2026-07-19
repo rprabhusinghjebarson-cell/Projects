@@ -2,10 +2,10 @@
   "version": "2.0.0",
   "tasks": [
     {
-      "label": "Run Current Python File",
+      "label": "Run Streamlit MVP",
       "type": "shell",
-      "command": "python",
-      "args": ["${file}"],
+      "command": "streamlit",
+      "args": ["run", "app/streamlit_app.py"],
       "group": { "kind": "build", "isDefault": true },
       "problemMatcher": []
     },
@@ -15,13 +15,6 @@
       "command": "pytest",
       "args": ["-v"],
       "group": "test",
-      "problemMatcher": []
-    },
-    {
-      "label": "Format Project (Black)",
-      "type": "shell",
-      "command": "black",
-      "args": ["."],
       "problemMatcher": []
     },
     {
@@ -39,31 +32,17 @@
       "problemMatcher": []
     },
     {
+      "label": "Format Project (Black)",
+      "type": "shell",
+      "command": "black",
+      "args": ["."],
+      "problemMatcher": []
+    },
+    {
       "label": "Launch Jupyter Lab",
       "type": "shell",
       "command": "jupyter",
       "args": ["lab"],
-      "problemMatcher": []
-    },
-    {
-      "label": "Build Vector DB",
-      "type": "shell",
-      "command": "python",
-      "args": ["scripts/build_vector_db.py"],
-      "problemMatcher": []
-    },
-    {
-      "label": "Download Models",
-      "type": "shell",
-      "command": "python",
-      "args": ["scripts/download_models.py"],
-      "problemMatcher": []
-    },
-    {
-      "label": "Start FastAPI",
-      "type": "shell",
-      "command": "uvicorn",
-      "args": ["src.api.main:app", "--reload"],
       "problemMatcher": []
     }
   ]

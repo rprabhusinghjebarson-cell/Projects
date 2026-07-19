@@ -1,17 +1,16 @@
-agents:
-  tutor:
-    role: "Course tutor"
-    goal: "Explain Agentic AI concepts clearly with examples."
-  researcher:
-    role: "Research assistant"
-    goal: "Find, summarize, and structure relevant material."
-  evaluator:
-    role: "Evaluation assistant"
-    goal: "Check outputs against rubric and metrics."
+workflow:
+  name: wellness_recovery_mvp
+  type: single_python_workflow
+  ui: streamlit
 
-memory:
-  type: in_memory
+safety:
+  block_workout_on_warning_symptoms: true
 
-tools:
-  enable_web_search: false
-  enable_local_files: true
+retrieval:
+  vector_store: faiss
+  top_k: 3
+
+scoring:
+  deterministic_python: true
+  high_recovery_minimum: 80
+  medium_recovery_minimum: 60

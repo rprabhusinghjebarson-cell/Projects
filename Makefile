@@ -1,13 +1,7 @@
-.PHONY: setup install kernel test lint format notebook api demo clean
-
-setup:
-	python scripts/setup_environment.py
+.PHONY: install test lint fix format streamlit notebook clean
 
 install:
 	pip install -r requirements.txt
-
-kernel:
-	python -m ipykernel install --user --name iitm-agentic-ai --display-name "Python (IITM Agentic AI)"
 
 test:
 	pytest
@@ -15,17 +9,17 @@ test:
 lint:
 	ruff check .
 
+fix:
+	ruff check . --fix
+
 format:
 	black .
+
+streamlit:
+	streamlit run app/streamlit_app.py
 
 notebook:
 	jupyter lab
 
-api:
-	uvicorn src.api.main:app --reload
-
-demo:
-	python scripts/run_demo.py
-
 clean:
-	python scripts/clean_outputs.py
+	python -c "from pathlib import Path; [p.unlink() for p in Path('.').rglob('*.pyc')]; print('Cleaned Python bytecode files')"
