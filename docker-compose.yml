@@ -1,0 +1,17 @@
+services:
+  wellness-agent:
+    build: .
+    container_name: ai-wellness-recovery-agent
+    ports:
+      - "8501:8501"
+    env_file:
+      - .env
+    environment:
+      WELLNESS_DATA_DIR: /app/data
+      WELLNESS_VECTOR_DB_DIR: /app/vector_db/faiss_wellness
+      WELLNESS_LOG_PATH: /app/logs/logs.csv
+    volumes:
+      - ./data:/app/data:ro
+      - ./vector_db:/app/vector_db
+      - ./logs:/app/logs
+    restart: unless-stopped

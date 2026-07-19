@@ -12,7 +12,7 @@ This is a local, explainable wellness assistant that combines:
 - Streamlit UI
 - CSV logging
 
-The system is intentionally scoped to the Suggested Minimum Version from the requirements document. It does not implement LangGraph, multi-agent orchestration, PostgreSQL, Pinecone, memory, authentication, Docker deployment, CI/CD, LangSmith, Phoenix, or a human approval workflow.
+The system implements the Suggested Minimum Version from the capstone requirements. Advanced items such as LangGraph, multi-agent orchestration, PostgreSQL, Pinecone retrieval, memory, authentication, CI/CD, LangSmith, Phoenix, and human approval workflow are intentionally out of scope for the MVP. Docker support is included only as an optional local packaging/deployment path.
 
 ## Project structure
 
@@ -36,6 +36,8 @@ src/
 vector_db/
 requirements.txt
 README.md
+Dockerfile
+docker-compose.yml
 ```
 
 ## Setup
@@ -61,13 +63,51 @@ GOOGLE_API_KEY=...
 
 If no API key is available, the app still runs with a deterministic local fallback response so the MVP can be demonstrated safely.
 
-## Run the app
+## Run locally
 
 ```powershell
 streamlit run app/streamlit_app.py
 ```
 
 The app uses `data/wearable_metrics.csv` by default. You can upload your own CSV from the Streamlit page.
+
+## Run with Docker
+
+Build and run:
+
+```powershell
+docker build -t ai-wellness-recovery-agent .
+docker run --env-file .env -p 8501:8501 ai-wellness-recovery-agent
+```
+
+Or use Docker Compose:
+
+```powershell
+docker compose up --build
+```
+
+Then open:
+
+```text
+http://localhost:8501
+```
+
+Do not put real API keys in the Docker image. Keep them in `.env` and pass them at runtime with `--env-file .env` or Docker Compose.
+
+## Push to GitHub
+
+```powershell
+git remote add origin https://github.com/rprabhusinghjebarson-cell/Projects.git
+git branch -M main
+git push -u origin main
+```
+
+If the remote already exists:
+
+```powershell
+git remote set-url origin https://github.com/rprabhusinghjebarson-cell/Projects.git
+git push -u origin main
+```
 
 ## Run checks
 
@@ -101,6 +141,12 @@ Each request is appended to:
 
 ```text
 logs.csv
+```
+
+When running with Docker Compose, logs are written to:
+
+```text
+logs/logs.csv
 ```
 
 Logged fields include timestamp, question, recovery score, retrieved chunks, safety status, and final LLM/fallback response.

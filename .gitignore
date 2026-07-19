@@ -18,8 +18,14 @@ env/
 
 # Generated local artifacts
 logs.csv
+logs/
 vector_db/faiss_wellness/
 outputs/
+submission/*.zip
+*.mp4
+*.mov
+*.avi
+*.mkv
 
 # Keep placeholders/documentation
 !vector_db/README.md
